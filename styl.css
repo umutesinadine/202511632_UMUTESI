@@ -1,0 +1,15 @@
+/*styl.css */
+mg{
+    height: 20px;
+    width: 15px;
+}
+body{
+    text-align: center;
+}
+fieldset{
+    width: 1500px;
+    background-color: pink;
+}
+a{
+    display: inline-block;
+}
